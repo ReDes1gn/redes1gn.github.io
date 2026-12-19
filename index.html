@@ -9,6 +9,10 @@
 <link rel="icon" type="image/svg+xml" href="/icon.svg">
 <link rel="alternate icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/icon.svg">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="LunarWerx">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="alternate" type="text/markdown" href="https://redesign.lunarwerx.com/index.md">
 
 <!-- Open Graph / share card -->
 <meta property="og:type" content="website">
@@ -25,6 +29,7 @@
 <meta name="twitter:title" content="RēDesign: reimagine any screen with every major AI model at once">
 <meta name="twitter:description" content="One screenshot in, a wall of redesigns out. It runs past Claude, GPT, Gemini and more at once.">
 <meta name="twitter:image" content="https://redesign.lunarwerx.com/og-image.png">
+<meta name="twitter:image:alt" content="RēDesign: one screenshot in, a wall of AI redesigns out">
 
 <style>
   /* Archivo, Fragment Mono and Fraunces are self-hosted from /fonts (see fonts/LICENSE.txt).
@@ -906,6 +911,8 @@
   .faq-item[open]>summary::after{content:"\2212"}
   .faq-item>summary:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
   .faq-a{padding:0 2px 16px;margin:0;color:var(--ink-2);line-height:1.6;max-width:72ch}
+  .studio-note{margin:32px 0 0;padding:18px 22px;background:var(--paper-2);border:1px solid var(--hair);border-left:3px solid var(--ink);color:var(--ink);font-size:.98rem;line-height:1.58;max-width:72ch}
+  .studio-note cite{display:block;margin-top:8px;font-family:var(--mono);font-style:normal;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
 </style>
 <script>document.documentElement.classList.add('js');</script>
 <style>
@@ -988,13 +995,19 @@ a.lw-parent:hover .lw-tip,a.lw-parent:focus-visible .lw-tip{opacity:1;visibility
   "@graph": [
     {
       "@type": "SoftwareApplication",
-      "sameAs": ["https://github.com/LunarWerxs/ReDesign", "https://github.com/ReDes1gn"],
+      "sameAs": [
+        "https://github.com/LunarWerxs/ReDesign",
+        "https://github.com/ReDes1gn",
+        "https://github.com/LunarWerxs",
+        "https://lunarwerx.com/"
+      ],
       "@id": "https://redesign.lunarwerx.com/#app",
       "name": "RēDesign",
       "description": "Drop in one UI screenshot and RēDesign runs it past Claude, GPT, Gemini and more at once, then lines up every redesign next to the original so you can compare.",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Windows, Linux, macOS (Apple silicon)",
       "softwareVersion": "1.8.0",
+      "dateModified": "2026-12-19",
       "url": "https://redesign.lunarwerx.com/",
       "softwareHelp": {
         "@type": "CreativeWork",
@@ -1013,7 +1026,8 @@ a.lw-parent:hover .lw-tip,a.lw-parent:focus-visible .lw-tip{opacity:1;visibility
       "offers": {
         "@type": "Offer",
         "price": "0",
-        "priceCurrency": "USD"
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
       },
       "author": {
         "@id": "https://lunarwerx.com/#org"
@@ -1037,6 +1051,7 @@ a.lw-parent:hover .lw-tip,a.lw-parent:focus-visible .lw-tip{opacity:1;visibility
       "@type": "WebSite",
       "@id": "https://redesign.lunarwerx.com/#site",
       "name": "RēDesign",
+      "dateModified": "2026-12-19",
       "url": "https://redesign.lunarwerx.com/",
       "publisher": {
         "@id": "https://lunarwerx.com/#org"
@@ -1461,6 +1476,9 @@ a.lw-parent:hover .lw-tip,a.lw-parent:focus-visible .lw-tip{opacity:1;visibility
             <p>Every run is written to a manifest. Full CLI twin, MCP server for agents.</p>
           </li>
         </ul>
+        <article aria-label="LunarWerx studio note">
+          <blockquote class="studio-note rv">"We built RēDesign to fire one UI screenshot at multiple AI models in parallel and render every result as real HTML beside the original, so you compare working pages instead of chat replies."<cite>- Michael Griswold, LunarWerx</cite></blockquote>
+        </article>
       </div>
     </div>
   </section>
@@ -1595,7 +1613,7 @@ a.lw-parent:hover .lw-tip,a.lw-parent:focus-visible .lw-tip{opacity:1;visibility
       </ul>
     </div>
     <div class="colophon">
-      <span>PolyForm Noncommercial &middot; made by LunarWerx &middot; last updated 2026-08-23</span>
+      <span>PolyForm Noncommercial &middot; made by LunarWerx &middot; last updated <time datetime="2026-12-19">2026-12-19</time></span>
       <span class="aside">Photography permitted.</span>
     </div>
   </div>
